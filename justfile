@@ -1,0 +1,10 @@
+default: run
+
+run:
+    cargo run
+    
+build:
+    cargo build --release
+
+clean:
+    cargo clean

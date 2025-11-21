@@ -1,0 +1,10 @@
+[package]
+name = "particle_life"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.14"
+rand = "0.8"
+bytemuck = { version = "1.16", features = ["derive"] }
+wgpu = "0.20"
